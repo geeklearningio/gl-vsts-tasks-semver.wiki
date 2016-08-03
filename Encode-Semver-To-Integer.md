@@ -1,0 +1,1 @@
+This tasks encodes semantic version number to integer assigning each part to configurable bits.
