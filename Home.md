@@ -1,6 +1,6 @@
 ![Icon](https://github.com/geeklearningio/gl-vsts-tasks-semver/blob/master/Extension/extension-icon.png)
 
-# Variable Helpers Build and Release Tasks
+# Semantic Versioning Build and Release Tasks
 
 Visual Studio Team Services Build and Release Management extensions that help you work with semantic versioning.
 
@@ -13,6 +13,10 @@ You can find the latest stable version of the VSTS Extension tasks on the [Visua
 Our tasks are build and published in continuous (thanks to VSTS, of course). If you are interested or want to contribute, you can ask us the access of the private prerelease extension to install it to your account.
 By definition, this prerelease extension could introduce breaking changes, or could be very unstable, so it is not recommended to use it for your builds and releases, but only for testing purposes.
 
+## How-to's
+
+* [Report an issue](https://github.com/geeklearningio/gl-vsts-tasks-semver/wiki/How-to-Report-an-issue)
+
 ## Tasks included
 
-* **[Encode Semver To Integer](https://github.com/geeklearningio/gl-vsts-tasks-semver/wiki/Encode-Semver-To-Integer)**: Load variables from a json file.
+* **[Encode Semver To Integer](https://github.com/geeklearningio/gl-vsts-tasks-semver/wiki/Encode Semver To Integer)**: Encode a semantic versioning number to an integer, assigning each part to configurable bits
