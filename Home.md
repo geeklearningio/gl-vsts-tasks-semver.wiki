@@ -19,4 +19,4 @@ By definition, this prerelease extension could introduce breaking changes, or co
 
 ## Tasks included
 
-* **[Encode Semver To Integer](https://github.com/geeklearningio/gl-vsts-tasks-semver/wiki/Encode Semver To Integer)**: Encode a semantic versioning number to an integer, assigning each part to configurable bits
+* [Encode Semver To Integer](https://github.com/geeklearningio/gl-vsts-tasks-semver/wiki/Encode%20Semver%20To%20Integer): Encode a semantic versioning number to an integer, assigning each part to configurable bits
